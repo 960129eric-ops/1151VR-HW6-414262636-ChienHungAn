@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\1151VR-HW6-414262636-\u7C21\u5B8F\u5B89\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\user\\1151vr-hw6-414262636-\u7C21\u5B8F\u5B89\\assets\\gamedirector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\gamedirector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\user\\1151vr-hw6-414262636-\u7C21\u5B8F\u5B89\\assets\\itemfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\itemfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\user\\1151vr-hw6-414262636-\u7C21\u5B8F\u5B89\\assets\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\user\\1151vr-hw6-414262636-\u7C21\u5B8F\u5B89\\assets\\fallingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\fallingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BasketController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\1151VR-HW6-414262636-\u7C21\u5B8F\u5B89\\Assets\\BasketController.cs",
+              "RelativeDocumentMoniker": "Assets\\BasketController.cs",
+              "ToolTip": "C:\\Users\\User\\1151VR-HW6-414262636-\u7C21\u5B8F\u5B89\\Assets\\BasketController.cs",
+              "RelativeToolTip": "Assets\\BasketController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAmwHAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:47:14.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FallingItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\1151VR-HW6-414262636-\u7C21\u5B8F\u5B89\\Assets\\FallingItem.cs",
+              "RelativeDocumentMoniker": "Assets\\FallingItem.cs",
+              "ToolTip": "C:\\Users\\User\\1151VR-HW6-414262636-\u7C21\u5B8F\u5B89\\Assets\\FallingItem.cs",
+              "RelativeToolTip": "Assets\\FallingItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:47:05.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameDirector.cs",
+              "DocumentMoniker": "C:\\Users\\User\\1151VR-HW6-414262636-\u7C21\u5B8F\u5B89\\Assets\\GameDirector.cs",
+              "RelativeDocumentMoniker": "Assets\\GameDirector.cs",
+              "ToolTip": "C:\\Users\\User\\1151VR-HW6-414262636-\u7C21\u5B8F\u5B89\\Assets\\GameDirector.cs",
+              "RelativeToolTip": "Assets\\GameDirector.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAswHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:46:57.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ItemFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\1151VR-HW6-414262636-\u7C21\u5B8F\u5B89\\Assets\\ItemFactory.cs",
+              "RelativeDocumentMoniker": "Assets\\ItemFactory.cs",
+              "ToolTip": "C:\\Users\\User\\1151VR-HW6-414262636-\u7C21\u5B8F\u5B89\\Assets\\ItemFactory.cs",
+              "RelativeToolTip": "Assets\\ItemFactory.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAswFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T15:56:54.297Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
